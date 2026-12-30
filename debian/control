@@ -1,0 +1,18 @@
+Source: libreoffice-extq
+Section: none
+Priority: optional
+Maintainer: Q4OS Team <devteam@q4os.org>
+Build-Depends: debhelper (>= 9~), q4os-devpack-base, rsync
+Standards-Version: 3.8.4
+
+Package: libreoffice-extq
+Architecture: all
+Pre-Depends: libreoffice-writer | libreoffice
+Depends: q4os-desktop (>= 4.0), libreoffice-calc, libreoffice-impress, libreoffice-draw, libreoffice-math, libreoffice-base
+Recommends: libsane1, libpaper-utils, libreoffice-gtk3, libreoffice-gtk4, libreoffice-kf5, libreoffice-kf6, libreoffice-plasma, libreoffice-style-breeze, libreoffice-style-colibre, libreoffice-report-builder, libreoffice-nlpsolver, libreoffice-script-provider-python, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation, fonts-liberation-sans-narrow, fonts-linuxlibertine, fonts-dejavu, fonts-noto-core
+Conflicts: q4os-libreoffice
+Replaces:
+Breaks:
+Description: LibreOffice metapackage
+
+#todo: fully move libreoffice-plasma dependency into qch_prerun.dvt
